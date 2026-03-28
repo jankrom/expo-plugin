@@ -1,0 +1,30 @@
+{
+  "name": "expo",
+  "version": "1.0.0",
+  "description": "Unofficial Codex plugin made by the community that bundles official Expo skills and Expo MCP configuration.",
+  "author": {
+    "name": "Justin Ankrom",
+    "email": "justinankrom1@gmail.com",
+    "url": "https://github.com/jankrom"
+  },
+  "homepage": "https://github.com/jankrom/expo-plugin",
+  "repository": "https://github.com/jankrom/expo-plugin",
+  "keywords": ["expo", "react-native", "eas", "mcp", "skills"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Expo",
+    "shortDescription": "Unofficial Codex plugin made by the community with official Expo skills and Expo MCP.",
+    "longDescription": "This is an unofficial Codex plugin created by the community. It bundles the official Expo team skills and Expo MCP configuration for Codex, but the plugin package itself is not created, maintained, or endorsed by Expo.",
+    "developerName": "Justin Ankrom",
+    "category": "Developer Tools",
+    "capabilities": ["Skills", "MCP", "Docs", "EAS"],
+    "websiteURL": "https://github.com/jankrom/expo-plugin",
+    "defaultPrompt": [
+      "Create an EAS workflow for preview builds.",
+      "Investigate my most recent failed iOS build.",
+      "Test that all screens are working properly."
+    ],
+    "brandColor": "#000020"
+  }
+}
